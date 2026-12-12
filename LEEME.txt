@@ -1,0 +1,47 @@
+YOUTUBER LIFE - Etapa 1 (version 0.1.0)
+======================================
+
+QUE ES ESTO
+Es el proyecto del mod. NO es el mod todavia: hay que "compilarlo" (convertirlo en un
+archivo .jar). Eso lo hace GitHub solo, gratis, sin que instales nada.
+
+PASO A PASO (solo la primera vez)
+1. Entra a github.com y crea una cuenta (gratis).
+2. Arriba a la derecha toca el "+" y elegi "New repository".
+   Nombre: youtuber-life   |   Marca "Public"   |   toca "Create repository".
+3. Descomprimi este .zip en una carpeta.
+4. En tu repositorio nuevo toca "uploading an existing file".
+5. Abri la carpeta descomprimida, selecciona TODO lo que hay adentro
+   (incluida la carpeta oculta ".github") y arrastralo a la pagina de GitHub.
+   Espera a que termine de subir y toca el boton verde "Commit changes".
+6. Toca la pestana "Actions" (arriba). Vas a ver una ejecucion llamada "build"
+   que empieza sola. Espera unos 5 a 10 minutos hasta que aparezca un tilde verde.
+   - Si sale una X roja: entra, copia el error y mandaselo a Claude. Se arregla.
+7. Con el tilde verde: entra a esa ejecucion, baja hasta "Artifacts" y descarga
+   "YouTuberLife-mod". Es un .zip: descomprimilo.
+8. Adentro hay dos .jar. Usa el que se llama  youtuberlife-0.1.0.jar
+   (NO el que dice "sources").
+
+PREPARAR MINECRAFT (solo la primera vez)
+- Fabric instalado para 1.21.1 en SKLauncher.
+- Fabric API para 1.21.1 (gratis en modrinth.com, buscar "Fabric API"). Version 0.116.19 o mas nueva.
+- Pone los DOS archivos (Fabric API y youtuberlife-0.1.0.jar) en la carpeta mods:
+  tecla Windows + R, escribi  %appdata%\.minecraft\mods  y Enter.
+
+COMO PROBARLO EN EL JUEGO
+Crea un mundo nuevo (o abri uno) con el perfil de Fabric 1.21.1 y escribi en el chat:
+  /yt ayuda
+  /yt crear MiCanal
+  /yt grabar gameplay
+  /yt editar
+  /yt miniatura pro
+  /yt publicar Mi primer video increible
+Despues dormi o pasa el dia: tus videos reciben vistas, likes, comentarios y suscriptores.
+Si queres probar rapido (con permisos de operador / trucos activados):
+  /yt admin dia 5        (avanza 5 dias)
+  /yt admin dinero 5000  (te da plata)
+Mira tus numeros con  /yt estado  y  /yt videos.
+
+SI ALGO FALLA
+Mandale a Claude el mensaje de error (o una captura). Si el juego se cierra, pasale el archivo
+.minecraft\logs\latest.log.
